@@ -1,0 +1,87 @@
+
+
+@media screen and (max-width:570px) {
+
+    .header .continer .logo{
+        width: 60%;float: left;
+    }
+    .header .continer .logo img{
+        width: 22%;margin-top: 5px;
+    }
+
+    
+    .header .continer .nav h1{/*hadi > m3ntha li bant nav*/
+        display: inline-block;
+        color: white;font-size: 18px;
+        padding:20px 5px;
+        margin-top: 5px;
+        
+         
+     }
+
+
+    .main{
+ 
+        height: auto;
+    }
+
+
+    .first{
+        margin-top: 28px;
+    }
+    .main .first .image{
+        float: none;
+        width: 100%;
+        height: 300px;
+        position: none;
+        
+        
+    }
+    .main .first .image img{
+        position: none;
+        width: 90%;
+        height: 100%;
+        border-radius: 0;
+        margin-left: 25px;
+    }
+    .main .first .image1{
+        float: none;
+        width: 100%;
+        height: 300px;
+        position: none;
+        margin-top: 15px;
+    }
+    .main .first .image1 img{
+        position: none;
+        width: 90%;
+        height: 100%;
+        border-radius: 0;
+        margin-left: 1px;
+    }
+    
+    .main .first .first-info{
+        float: none;
+        width: 390px;
+        height: 300px;
+        padding-left: 40px;
+        padding-top: 30px;
+        border: 3px solid rgb(57, 120, 228);
+        margin-left: 24px;
+        border-radius: 0;
+        margin-top: 20px;
+    }
+    .main .first .first-info1{
+        float: none;
+        width: 390px;
+        height: 300px;
+        padding-left: 40px;
+        padding-top: 30px;
+        border: 3px solid rgb(57, 120, 228);
+        margin-left: 24px;
+        border-radius: 0;
+        margin-top: 20px;
+        
+    }
+
+
+}

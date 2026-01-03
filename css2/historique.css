@@ -1,0 +1,137 @@
+*{
+    margin: 0;padding: 0;
+}
+.continer{
+    width: 90%;
+    margin:0 auto;
+    
+}
+.claire{
+    clear: both;
+   
+}
+
+/*header*/
+
+.header{
+    height: 70px;
+    background: rgba(0, 0, 0, 0.4);
+    ;/*lazm diro 100% puisque position fixed thawalak block l inlin-block*/
+}
+
+.header .continer .logo{
+    width: 65%;float: left;
+    
+}
+.header .continer .logo img{
+    width: 10%;margin-top: 0px;
+    cursor: pointer;
+}
+.header .continer .nav{
+   width: 35%;
+  float: left;
+}
+.header .continer .nav h1{
+   display: inline-block;
+   font-size: 30px;
+   padding:20px 5px;
+   
+    
+}
+.header .continer .nav h1 a{
+    text-decoration: none;
+    color: white;
+}
+
+
+.header .continer .nav h1:after
+{
+    content: "";height: 3px;display: block;/*hada after inline lazm trj3o block bach ymchi*/
+    background: rgb(57, 120, 228);margin-top: 2.5px;width:0;
+}
+
+
+.header .continer .nav h1:hover:after{/*kinroh 3nd a li f li a3tini after ndirlha width 100%*/
+    width: 100%;transition:width .8s;
+}
+
+
+
+
+
+/*main*/
+.main{
+    width: 100%;/*rah ydilk kml lktiba li f dive*/
+    height: 100vh;
+    background:linear-gradient(rgba(60, 53, 63, 0.7),rgba(52, 44, 50, 0.75)), url("../images/event/IMG_20220305_112439.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+.first{
+    margin-top: 28px;
+}
+.main .first .image{
+    float: left;
+    width: 45%;
+    height: 250px;
+    position: relative;
+    
+    
+}
+.main .first .image img{
+
+    width: 100%;
+    height: 100%;
+    border-radius: 150px;
+}
+.main .first .image1{
+    float: left;
+    width: 45%;
+    height: 250px;
+    margin-left: 28px;
+    position: relative;
+}
+.main .first .image1 img{
+
+    width: 100%;
+    height: 100%;
+    border-radius: 150px;
+}
+
+.main .first .first-info{
+    float: left;
+    width: 45%;
+    height: 220px;
+    padding-left: 40px;
+    padding-top: 30px;
+    border: 3px solid rgb(57, 120, 228);
+    margin-left: 28px;
+    border-radius: 150px;
+}
+.main .first .first-info1{
+    float: left;
+    width: 45%;
+    height: 220px;
+    padding-left: 40px;
+    padding-top: 30px;
+    border: 3px solid rgb(57, 120, 228);
+    border-radius: 150px;
+    
+}
+
+.main .first .first-info p{
+    color: wheat;
+    font-family: Tahoma;
+    line-height: 2;
+    font-weight: bold;
+
+}
+.main .first .first-info1 p{
+    color: wheat;
+    font-family: Tahoma;
+    line-height: 2;
+    font-weight: bold;
+
+}

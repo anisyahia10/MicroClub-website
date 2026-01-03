@@ -1,0 +1,229 @@
+*{
+    margin: 0;padding: 0;
+}
+
+.claire{
+    clear: both;
+}
+.header{
+    width: 100%;
+    height: 350px;
+    background:rgb(79, 3, 84);
+    background-size: cover;
+}
+.continer{
+    width: 80%;
+    margin: auto;
+}
+.header .heading-left{
+    width: 40%;
+    float: left;
+    text-align: center;
+    margin-top: 10PX;
+    margin-left: 60px;
+    border-right:1px solid rgb(107, 110, 108) ;
+}
+#logo{
+    width: 30%;
+    position: relative;
+    right: 16%;
+    cursor: pointer;
+}
+.header .heading-left h2{
+    width: 60%;
+    margin-left: 20px;
+    color: white;
+    line-height: 1.8;
+    font-size: 25px;
+}
+.header .heading-left h2 span{
+    display: block;
+    width: 30%;
+    margin-left: 114px;
+    text-align: center;
+}
+.header .heading-left h2 span:hover{
+color: #00bc8a;
+cursor: pointer;
+transition: color .8s;
+}
+
+.header .heading-right{
+    float: left;
+    width: 55%;
+    
+    
+}
+.header .heading-right img{
+    height: 345px;
+    width: 100%;
+    border: 3px solid #00bc8a;
+}
+
+.header .heading-left button{
+    border: 0;
+    color: white;
+    text-transform: uppercase;
+    margin-top: 15px;
+    margin-right: 175px;
+    width: 200px;
+    background:#00bc8a  ;
+    padding: 10px 0;
+    border-radius: 25px;
+    font-size: 18px;
+    transition:background 1s;
+    cursor: pointer;
+    
+
+}
+.header .heading-left button:hover{
+    background: linear-gradient(135deg,hsla(320, 97%, 63%, 0.65), #00bc8a );
+    
+}
+
+
+/*ragna section */
+.ragna{
+    width: 100%;height: auto;
+    border-bottom: 2px solid gray;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.ragna .ragna-left{
+    width: 50%;
+    float: left;
+    border-right: 2px solid #DDD;
+}
+.ragna .ragna-left h2{
+    font-family: Tahoma;
+    color:#777;
+    text-decoration: underline;
+}
+.ragna .ragna-left p{
+    font-family: Tahoma;
+    color: #888;
+    line-height: 1.9;
+    margin-top: 22px;
+}
+.ragna .ragna-left button{
+    border: 0;
+    width: 200px;
+    border-radius: 30px;
+    padding: 15px;
+    text-transform: uppercase;
+    background: #fff;
+    border: 1PX solid #DDD;
+    color: #888;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background .7s;
+}
+.ragna .ragna-left button:hover{
+    background: #00bc8a;
+    color: wheat;
+}
+.ragna .ragna-right{
+    float: left;
+    width: 40%;
+    margin-left: 5%;
+    margin-top: 35px;
+    visibility: hidden;/*hadi bach tatkhaba w ndir b java script ki ncliki 3la button takhrej*/
+ 
+}
+.ragna .ragna-right p{
+    line-height: 1.9;
+    color: #666;
+    font-weight: bold;
+    font-family: Tahoma;
+}
+.ragna .ragna-right i{
+    padding-right:25px;
+    color: #00bc8a;
+}
+
+/*pharetra*/
+.pharetra{
+    width: 100%;height: auto;/*rah ydilk kml lktiba li f dive*/
+    padding-top: 50px;padding-bottom: 50px;
+    background: #f2f2f2;
+}
+.pharetra .first{
+    margin-top: 25px;
+    width: 100%;
+    height: 470px;
+}
+.pharetra .first img{
+    float: left;
+    width: 50%;
+    height: 100%;
+}
+.pharetra .first .first-info{
+    float: left;
+    width: 40%;
+    height: 100%;
+    padding-left: 60px;
+    padding-top: 20px;
+    
+}
+.pharetra .first .first-info h2,h3,h4{
+    font-family: Tahoma;
+    color: #777;
+    text-decoration: underline;
+    padding-bottom: 20px;
+
+}
+.pharetra .first .first-info p{
+    color: #888;
+    font-family: Tahoma;
+    line-height: 2;
+    font-weight: bold;
+    padding-bottom: 25px;
+
+}
+.pharetra .first .first-info .p1{
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+
+
+/*fooer*/
+.footer{
+    background: rgb(65, 2, 69);
+    text-align: center;
+    padding: 50px 0;
+}
+.footer-liste{
+    list-style: none;
+    margin: 20px 0;
+}
+.footer-liste li{
+    display: inline-block;
+    
+}
+.footer-liste li a{
+    display: block;
+    width: 50px;height: 50px;
+    background:var(--bckcolor) ;
+    color: white;
+    margin: 0 5px;
+    transition: opacity .5s;
+    border-radius: 50%;
+}
+.footer-liste li a i{
+    line-height: 50px;
+}
+.footer-liste li a:hover{
+    opacity: .7;
+}
+.footer-text{
+    color: #999;
+    text-transform: var(--txtmaj);
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.footer img{
+    width: 8%;
+    cursor: pointer;
+}

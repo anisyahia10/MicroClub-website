@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+.heider{
+    width: 100%;
+    height: 100vh;
+    background:linear-gradient(rgba(4, 18, 46, 0.7),rgba(6, 26, 66, 0.75)), url("../images/background/pexels-pixabay-462331.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+
+.section-head{
+    text-align: center;
+    padding-top:0 ;
+}
+.section-head .section-title{
+    font-size: 35px;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+    margin-top: 30px;
+    display: inline-block;
+}
+.claire{
+    clear: both;
+}
+.section-head .ligne{
+
+    display: block;
+    width: 50px;
+    height: 4px;
+    background-color: royalblue;
+    margin:0 auto 40px auto;
+}
+
+
+
+
+.section-head p{
+    margin-top: 0px;
+    font-family: Tahoma;
+    font-weight: bold;
+    color:#888;
+    
+}
+
+
+
+.continer{
+    
+    text-align: center;
+    
+}
+
+
+
+
+#logo{
+   
+   position: absolute;
+    width: 100px;
+   left: 50px;
+   top: 20px;
+    cursor: pointer;
+    margin-bottom: 0;
+}
+
+/*form */
+.forms{
+   height: auto;
+    width: 80%;
+    margin:20px auto;
+  
+}
+.forms .inputs{
+    background: white;
+    padding: 50px 50px;
+    width: 40%;
+    float: left;
+    margin-bottom: 5px;
+    border-radius: 25px;
+}
+.forms .inputs h2{
+  font-family: Tahoma;
+  margin-bottom: 20px;
+}
+
+.forms .inputs input[type=text],input[type=email]{
+     width: 400px;height: 40px;
+     padding-left: 10px;
+     margin-bottom: 10px;
+     outline: 0; /*hna bach kt3bz 3la input ytnaha lkhat*/
+     border: none;
+     border-bottom:1px solid #777;
+     font-size: 15px;
+     font-weight: bolder;
+     
+     background: none;
+}
+.forms .inputs textarea{
+    width: 400px;
+    padding-left: 10px;padding-top: 10px;
+    outline: 0;
+    border: none;
+     border-bottom:1px solid #777;
+     font-size: 15px;
+     font-weight: bolder;
+     background: none;
+     height: 40px;
+}
+.forms .inputs input[type=submit]{
+    width: 100px;
+    margin-top: 50px;
+    margin-right: 310px;
+    border: 1px solid #DDD;
+    text-transform: uppercase;
+    border-radius: 5px;
+    padding: 15px;
+    cursor: pointer;
+    background: rgb(40, 167, 230);
+}
+.forms .links{
+    float: left;
+    padding-top: 50px;
+    padding-left:50px ;
+    margin-top: 20px;
+    margin-left: 170px;
+
+}
+.forms .links a{
+    line-height: 3.5;
+    color: white;
+    font-weight: 600;
+    display: block;
+}
+.forms .links i{
+    padding-right: 25px;
+    color: rgb(40, 167, 230);
+}
+
+
+

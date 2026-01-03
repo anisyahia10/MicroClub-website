@@ -1,0 +1,100 @@
+
+@media screen and (max-width:570px) {
+
+    .section-head .ligne{
+
+        display: block;
+        width: 50px;
+        height: 4px;
+        background-color: royalblue;
+        margin:0 auto 10px auto;
+    }
+    .section-head p{
+        font-size: 14px;
+    }
+    .section-head .section-title{
+        font-size: 25px;
+    }
+    .section-head .ligne{
+        width: 40px;
+        height: 2;
+    }
+
+    .forms{
+        position: relative;
+        height: auto;
+         width: 80%;
+         margin: auto;
+         padding: 50px 0;
+        
+     }
+
+     #logo{
+   
+        position: absolute;
+         width: 50px;
+        left: 40px;
+        top: 20px;
+         cursor: pointer;
+     }
+
+
+    .forms .inputs{
+        float: none;
+        background: white;
+        padding: 30px 30px;
+        width: 40%;
+        height: 300px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-10%);
+        
+        
+    }
+
+
+    
+.forms .inputs input[type=text],input[type=email]{
+    width: 150px;
+    height: 30px;
+
+}
+.forms .inputs textarea{
+   width: 150px;
+   height: 30;
+}
+.forms .inputs input[type=submit]{
+   width: 80px;
+   font-size: 10px;
+   font-weight: bold;
+   margin: 15px 10px;
+   
+}
+    
+.forms .links{
+    float: none;
+    padding-top: 0;
+    padding-left:0 ;
+    margin-top: 0;
+    margin-left: 0;
+    margin-bottom: 0;
+    position: absolute;
+    top: 400px;
+    
+    
+
+}
+.forms .links a{
+    font-size: 10px;
+    color: white;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.forms .links i{
+    padding-right: 5px;
+    color: rgb(40, 167, 230);
+}
+
+}

@@ -1,0 +1,245 @@
+/*general*/
+
+
+*{
+    padding: 0;margin: 0;
+    box-sizing: border-box;/*hadi bach kidir pading matzidch lespace rah tdilk m div ta3k*/
+}
+/*variables*/
+:root{
+    --bckcolor : rgb(65, 130, 216);/*hadi variable ki thb z3ma tbdl la color tbdl ghir hna w ytbdlo kml*/
+    --txtmaj :uppercase
+}
+
+
+.claire{
+   /* overflow: hidden;/*hadi bach tnahi problem ta3 flaot*/
+   clear: both;
+}
+.continer{
+    width: 80%;margin: auto;
+}
+h1,h2,h3,h4,h5,h6{
+    font-family: montserrat,sans-serif;
+}
+button{
+    font-family: inherit;/*ma3natha khat ta3 body*/
+ 
+}
+
+
+/*general section head*/
+.section-head{
+    text-align: center;
+    margin-bottom: 5px;
+}
+.section-head .section-title{
+    font-size: 35px;
+    text-transform: capitalize;
+    /*.pd-y{
+    padding: 120px 0;/*hna pading ta3 about*/
+}
+
+.section-head .ligne{
+    display: block;
+    width: 50px;
+    height: 4px;
+    background-color: royalblue;
+    margin:0 auto 10px auto;
+}
+.pd-y{
+    padding: 20px 0;/*hna pading ta3 about*/
+}
+
+
+/*
+#logo{
+    width: 600px;
+    margin-left: 240px;
+
+}
+*/
+
+#logo{
+    width: 20%;
+    margin-left: 40%;
+    cursor: pointer;
+}
+
+
+
+
+
+/*get section*/
+
+h5{
+    color: green;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.get-input{
+    background: white;
+    padding: 50px 0;
+    border: 2px solid var(--bckcolor) ;
+    width: 65%;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+.get-fr{
+    text-align: center;
+    margin-bottom: 25px;
+
+}
+.get-fr.f{
+    position: relative;
+}
+.get-fr h3{
+    display: inline-block;
+    position: absolute;
+    left: 115px;
+    color: grey;
+    top: 3px;
+
+}
+.rd{
+    display: inline-block;
+    position: absolute;
+    left: 250px;
+    top: 5px;
+}
+
+input[type="radio"]{
+    margin-right:10px;
+}
+
+
+
+input[type="text"]{
+    width: 32%;
+    padding:10px 8px;/*padding hada raho 3la name bach twasa3 lcari ta3k*/
+    margin: 0 10px;
+    border: 1px solid #e8e8e8;
+    background: rgb(245, 239, 239);
+}
+input[type="email"]{
+    width: 32%;
+    padding:10px 8px;/*padding hada raho 3la name bach twasa3 lcari ta3k*/
+    margin: 0 10px;
+    border: 1px solid #e8e8e8;
+    background: rgb(245, 239, 239);
+}
+input[type="number"]{
+    width: 32%;
+    padding:10px 8px;/*padding hada raho 3la name bach twasa3 lcari ta3k*/
+    margin: 0 10px;
+    border: 1px solid #e8e8e8;
+    background: rgb(245, 239, 239);
+}
+.input-subject{
+    width: 66.5%;
+    margin:0 auto;
+    margin-top: 70px;
+}
+.input-subject .hj{
+    width: 100%;
+    margin-left: 0;
+    padding:10px 8px;
+    border: 1px solid #e8e8e8;
+    margin-bottom: 10px;
+    background: rgb(245, 239, 239);
+}
+.input-subject textarea {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 20px;
+    padding:10px 0 22px 8px;
+    border: 1px solid #e8e8e8;
+    opacity: .6;
+    font-weight: 530;
+    background: rgb(216, 202, 202);
+}
+
+
+
+.hj:focus,
+.input-subject textarea:focus,
+input[type="email"]:focus,
+input[type="text"]:focus{
+    outline: none;
+    border: 2px var(--bckcolor) solid ;
+}
+input[type="submit"]{
+width: 160px;
+padding: 12px 0;
+margin: 0 39%;
+margin-top: 3%;
+background:var(--bckcolor) ;
+color: white;
+border: none;
+cursor: pointer;
+border-radius: 5px;
+transition: opacity .5s;
+}
+input[type="submit"]:hover{
+    opacity: .85;
+}
+
+
+
+
+
+
+
+/*background */
+
+.get{
+    width: 100%;height: auto;
+    background: linear-gradient(135deg,hsla(245, 97%, 63%, 0.65), hsla(133, 89%, 49%, 0.60) );
+position: relative;
+}
+
+
+.colorbck{
+    background: linear-gradient(135deg,hsla(320, 97%, 63%, 0.60), hsla(199, 89%, 49%, 0.65) );
+}
+
+.get .continer .iconn1{
+    position: absolute;right: 60px;top: 30px;
+    cursor: pointer;
+    transform: scale(1);
+}
+
+
+
+.get .continer .iconn{
+    position: absolute;right: 60px;top: 30px;
+    cursor: pointer;
+    transform: scale(0);
+}
+
+
+/*boutton statistique*/
+
+.btn{
+    width: 80%;
+    text-align: center;
+    margin:20px auto;
+}
+.btn button{
+    width:400px ;
+    padding: 30px;
+    background: none;
+    border: 2px solid var(--bckcolor);
+    cursor: pointer;
+    font-size: 25px;
+    color: white;
+    font-weight: bolder;
+    border-radius: 15px;
+    transition: 0.7s;
+}
+
+.btn button:hover{
+    color: var(--bckcolor);
+    border: 2px solid mediumorchid;
+}

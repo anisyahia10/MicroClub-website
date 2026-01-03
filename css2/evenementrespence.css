@@ -1,0 +1,134 @@
+
+
+@media screen and (max-width:570px) {
+
+    .header{
+        width: 100%;
+        height: 500px;
+    }
+
+    .header .heading-left{
+        width: 100%;
+        float: none;
+        text-align: center;
+        margin-top: 0;
+        margin-left: 90px;
+        border-right:none ;
+    }
+    .header .heading-left h2{
+        width: 60%;
+        margin-left: 20px;
+        color: white;
+        line-height: 1.8;
+        font-size: 25px;
+    }
+    .header .heading-left h2 span{
+        margin-left: 35%;
+    }
+    
+    .header .heading-right{
+        float: none;
+        width: 100%;
+        
+        
+    }
+    
+    .header .heading-left button{
+        margin-top: 8px;
+        margin-bottom: 10px;
+        margin-right: 172px;
+        width: 140px;
+        
+    
+    }
+
+
+
+
+    /*ragna section */
+.ragna{
+    width: 100%;height: auto;
+    border-bottom: 2px solid rgb(96, 93, 93);
+    padding-top: 40%;
+}
+.ragna .ragna-left{
+    width: 100%;
+    float: none;
+    border-right: none;
+}
+
+.ragna .ragna-left p{
+    margin-top: 15px;
+}
+.ragna .ragna-left button{
+    border: 0;
+    width: 120px;
+   
+}
+
+.ragna .ragna-right{
+    float: none;
+    width: 100%;
+    margin-left: 5%;
+    margin-top: 5px;
+    
+}
+
+
+
+
+
+/*pharetra*/
+.pharetra{
+    width: 100%;height: auto;/*rah ydilk kml lktiba li f dive*/
+    padding-top: 50px;padding-bottom: 50px;
+    background: #f2f2f2;
+}
+.pharetra .first{
+    margin-top: 25px;
+    width: 100%;
+    height: 960px;
+    border: rgb(180, 119, 183) solid 2px;
+    padding: 10px 20px;
+}
+.pharetra .first img{
+    float: none;
+    width: 100%;
+    height: 50%;
+}
+
+
+.pharetra .first .first-info{
+    float: none;
+    width: 100%;
+    text-align: center;
+    padding-left: 0;
+    padding-top:5px;
+    height: 50%;
+}
+.pharetra .first .first-info h2{
+    font-family: Tahoma;
+    color: #777;
+    text-decoration: underline;
+    padding-bottom: 20px;
+
+}
+.pharetra .first .first-info p{
+    color: #888;
+    font-family: Tahoma;
+    line-height: 2;
+    font-weight: bold;
+    padding-bottom: 25px;
+
+}
+.pharetra .first .first-info .p1{
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+
+
+
+
+
+}
